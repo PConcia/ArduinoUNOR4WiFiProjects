@@ -1,0 +1,13 @@
+# Ignora file sensibili
+**/arduino_secrets.h
+
+# File di log e temporanei
+*.log
+*.tmp
+
+# Ignora librerie locali (modifica se vuoi includerne alcune)
+libraries/
+
+# Ignora file di sistema
+.DS_Store
+Thumbs.db
